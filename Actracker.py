@@ -113,7 +113,7 @@ ACTIVIDAD_REALIZADA = 'Actividad_Realizada'
 EXPLICACION = 'Explicación'
 
 # Variables.
-MINUTES_PERIOD = 10
+MINUTES_PERIOD = 15
 TIME_ERROR = 1
 
 # Noche.
